@@ -1,0 +1,45 @@
+{
+"dataset_description": "NeuroVista is a feature-engineered dataset designed to evaluate cognitive accessibility of web pages for neurodivergent users, including individuals with ADHD and dyslexia. Each instance represents a web page characterized by structural, visual, and accessibility-related features, along with weakly supervised labels indicating accessibility levels.",
+
+"feature_descriptions": {
+"total_elements": "Total number of DOM elements on the page",
+"avg_font_size": "Average font size across all text elements (in pixels)",
+"min_font_size": "Minimum font size detected (in pixels)",
+"max_font_size": "Maximum font size detected (in pixels)",
+"font_size_std": "Standard deviation of font sizes (indicates consistency)",
+"font_size_range": "Difference between maximum and minimum font sizes",
+"small_text_ratio": "Proportion of text elements smaller than 16px, which may impact readability",
+"heading_count": "Number of heading elements (h1–h6), indicating content structure",
+"low_contrast_count": "Number of elements failing WCAG AA contrast ratio (4.5:1)",
+"unique_colors": "Number of distinct text colors used",
+"unique_bg_colors": "Number of distinct background colors used",
+"color_variance": "Variance in color usage (higher values indicate inconsistency)",
+"element_density": "Number of elements per viewport area (proxy for visual clutter)",
+"avg_element_area": "Average size of elements in square pixels",
+"viewport_coverage": "Proportion of viewport occupied by content",
+"page_height_ratio": "Ratio of total page height to viewport height (scroll depth indicator)",
+"visual_complexity_score": "Composite metric representing visual complexity",
+"interactive_ratio": "Proportion of interactive elements relative to total elements",
+"button_count": "Number of button elements",
+"link_count": "Number of hyperlink elements",
+"form_input_count": "Number of form input fields",
+"interactive_elements_count": "Total number of interactive elements (buttons, links, inputs)",
+"image_ratio": "Proportion of images relative to total elements",
+"text_block_count": "Number of distinct text blocks",
+"avg_text_length": "Average number of characters per text block",
+"text_density": "Amount of text per viewport area",
+"poor_readability_count": "Number of elements with readability issues (e.g., long lines or dense text)"
+},
+
+"score_definitions": {
+"dyslexia_score": "Numerical score (0–100) indicating accessibility for users with dyslexia",
+"adhd_score": "Numerical score (0–100) indicating accessibility for users with ADHD",
+"neurotypical_score": "Numerical score (0–100) representing general usability for neurotypical users"
+},
+
+"label_definitions": {
+"Low": "Minimal accessibility barriers for the given cognitive profile",
+"Medium": "Moderate accessibility challenges present",
+"High": "Significant accessibility barriers present"
+}
+}

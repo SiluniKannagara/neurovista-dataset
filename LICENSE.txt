@@ -1,0 +1,52 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Siluni Kannangara
+
+This work is licensed under the Creative Commons Attribution 4.0 
+International License.
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by/4.0/
+
+or send a letter to:
+Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+
+---
+
+YOU ARE FREE TO:
+
+- Share: copy and redistribute the material in any medium or format
+- Adapt: remix, transform, and build upon the material for any purpose, 
+  even commercially
+
+UNDER THE FOLLOWING TERMS:
+
+- Attribution: You must give appropriate credit, provide a link to the 
+  license, and indicate if changes were made.
+
+- No additional restrictions: You may not apply legal terms or 
+  technological measures that legally restrict others from doing 
+  anything the license permits.
+
+---
+
+SUGGESTED CITATION:
+
+Kannangara, Siluni. (2026). NeuroVista: Cognitive-Specific Web Accessibility Dataset (Version 1.0.0). 
+Informatics Institute of Technology (IIT).
+https://github.com/SiluniKannagara/neurovista-dataset
+
+---
+
+For research and educational use only. Labels are generated using weak supervision 
+and should not be considered as ground truth.
+
+DISCLAIMER:
+
+THIS DATASET IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS 
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE 
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER 
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING 
+FROM, OUT OF OR IN CONNECTION WITH THE DATASET OR THE USE OR OTHER 
+DEALINGS IN THE DATASET.
