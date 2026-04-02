@@ -32,14 +32,12 @@ UNDER THE FOLLOWING TERMS:
 
 SUGGESTED CITATION:
 
-Kannangara, Siluni. (2026). NeuroVista: Cognitive-Specific Web Accessibility Dataset (Version 1.0.0). 
-Informatics Institute of Technology (IIT).
-https://github.com/SiluniKannagara/neurovista-dataset
+Kannangara, Siluni. (2026). NeuroVista: Cognitive-Specific Web Accessibility Dataset (Version 1.0.1). 
+Zenodo. https://doi.org/10.5281/zenodo.19389131
 
 ---
 
-For research and educational use only. Labels are generated using weak supervision 
-and should not be considered as ground truth.
+This dataset is released under CC BY 4.0. Labels are generated using weak supervision and may not represent ground truth.
 
 DISCLAIMER:
 
