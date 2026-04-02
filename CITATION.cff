@@ -2,8 +2,10 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "NeuroVista: Cognitive-Specific Web Accessibility Dataset"
-version: "1.0.0"
-date-released: "2026-03-21"
+version: "1.0.1"
+date-released: "2026-04-02"
+doi: "10.5281/zenodo.19389131"
+url: "https://doi.org/10.5281/zenodo.19389131"
 abstract: "A feature-engineered dataset for evaluating cognitive accessibility of web interfaces for neurodivergent users including ADHD and dyslexia."
 authors:
   - family-names: Kannangara
@@ -18,4 +20,5 @@ keywords:
   - machine learning
   - dataset
 license: CC-BY-4.0
+publisher: "Zenodo"
 repository-code: "https://github.com/SiluniKannagara/neurovista-dataset"
