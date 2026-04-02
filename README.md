@@ -172,4 +172,4 @@ WCAG Working Group, British Dyslexia Association, ADHD Foundation
 
 ---
 
-**Version:** 1.0 (March 2026)
+**Version:** 1.0.1 (April 2026)
