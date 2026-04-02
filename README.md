@@ -1,5 +1,9 @@
 # NeuroVista: Cognitive-Specific Web Accessibility Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19389131.svg)](https://doi.org/10.5281/zenodo.19389131)
+
+DOI: https://doi.org/10.5281/zenodo.19389131
+
 ## Overview
 
 A dataset for cognitive-specific web accessibility assessment, focusing on neurodivergent user needs.
@@ -130,8 +134,9 @@ See `collection_methodology/README.md` for details.
   author = {Kannangara, Siluni},
   title = {NeuroVista: Cognitive-Specific Web Accessibility Dataset},
   year = {2026},
-  publisher = {GitHub},
-  url = {"https://github.com/SiluniKannagara/neurovista-dataset"}
+  publisher = {Zenodo},
+  doi     = {10.5281/zenodo.19389131},
+  url     = {https://doi.org/10.5281/zenodo.19389131}
 }
 ```
 
